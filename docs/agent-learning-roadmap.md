@@ -15,6 +15,7 @@
 ```text
 AGENTS.md                         → 项目内长期有效的学习与更新规则
 docs/learning/profile.md          → 当前学习状态的唯一事实源
+docs/learning/stage-x/*.md        → 实际讲义、练习、回答、反馈和学习证据
 docs/agent-learning-roadmap.md    → 学习路线、阶段内容和验收标准
 ```
 
@@ -30,6 +31,8 @@ docs/agent-learning-roadmap.md    → 学习路线、阶段内容和验收标准
 - 一次有效学习结束，需要记录下一步行动。
 
 阶段切换的完整约束由项目根目录的 `AGENTS.md` 定义。如果档案没有成功更新，不得声称已经进入下一阶段。
+
+每个独立学习单元应在对应的 `docs/learning/stage-x/` 目录中形成学习文档。普通追问更新当前单元，不机械新增文件；`profile.md` 只保存当前状态、证据摘要和学习文档链接。
 
 ## 2. 最终目标
 

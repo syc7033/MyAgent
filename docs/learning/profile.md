@@ -23,13 +23,14 @@
 - 阶段名称：快速术语导航
 - 状态：进行中
 - 当前任务：建立 Agent 最小术语坐标，并完成第一轮场景分类
+- 当前学习文档：`docs/learning/stage-0/01-agent-basics.md`
 - 最后更新时间：2026-08-08
 
 ## 4. 当前阶段记录
 
 ### 阶段 0：快速术语导航
 
-- 动手任务：正在建立初始概念地图，并阅读第一版 Agent Loop 伪代码
+- 动手任务：第一轮讲义与 Agent Loop 伪代码已写入 `docs/learning/stage-0/01-agent-basics.md`；正在完成初始场景分类
 - 失败实验：待分析普通程序、Workflow 与 Agent 的边界案例
 - 客观验收：本阶段不做掌握性验收
 - 验收证据：尚未产生
@@ -61,6 +62,7 @@
 
 - 学习大模型、Prompt、上下文、Tool、Memory、RAG、Workflow 和 Agent Loop 的最小定义。
 - 完成第一轮普通程序、Workflow 与 Agent 场景分类，并记录判断理由。
+- 将练习回答、反馈和学习证据更新到 `docs/learning/stage-0/01-agent-basics.md`。
 
 ## 8. 关键决策
 
@@ -74,5 +76,6 @@
 
 - 本文档只保存当前学习状态、客观证据和关键决策，不保存完整聊天记录。
 - 当前学习路线见 `docs/agent-learning-roadmap.md`。
+- 各轮讲义、练习、回答和反馈保存在对应的 `docs/learning/stage-x/` 目录中。
 - 更新规则见项目根目录 `AGENTS.md`。
 - 本文档不得记录 API Key、访问 Token、密码或其他秘密。
